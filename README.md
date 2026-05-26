@@ -1,3 +1,5 @@
+(Terminé usando Lambda_FastAPI ya que me mostraba error al descargar el lambda_final)
+
 **Historial de comandos:
 
 - aws ecr get-login-password --region us-east-2 | docker login --username AWS --password-stdin 841162702019.dkr.ecr.us-east-2.amazonaws.com/final-punto1
